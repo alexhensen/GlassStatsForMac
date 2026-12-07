@@ -19,8 +19,8 @@
 
 ## Features
 
-- **CPU** — usage of all cores, with the load average if you like.
-- **Memory** — memory pressure with macOS's own green, yellow and red, or memory used; with used / total or swap.
+- **CPU** — usage of all cores, with the live clock speed of the performance and efficiency cores (or the load average).
+- **Memory** — memory pressure with macOS's own green, yellow and red, or memory used; with the amount used, used / total or swap.
 - **GPU** — usage and GPU memory.
 - **Network** — download and upload for all ports, or just Wi-Fi, Ethernet or your VPN, in MB/s or Mbps.
 - **Ping** — live latency to the server you actually care about (ICMP or TCP), with jitter and packet loss.
