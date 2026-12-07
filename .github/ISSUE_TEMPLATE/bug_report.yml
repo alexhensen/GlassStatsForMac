@@ -1,0 +1,98 @@
+name: Bug report
+description: Something doesn't work as expected.
+title: "[Bug] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! Please don't include personal information in logs or screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+      placeholder: "My Temperature key shows 'Sensors unavailable' while Activity Monitor works fine."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Add the Temperature action to a key
+        2. Choose the GPU sensor
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      description: Apple menu → About This Mac.
+      placeholder: "MacBook Pro 14-inch, M4 Pro, macOS 26.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Stream Deck model
+      multiple: true
+      options:
+        - Stream Deck (MK.2 / 15 keys)
+        - Stream Deck Mini
+        - Stream Deck XL
+        - Stream Deck +
+        - Stream Deck + XL
+        - Stream Deck Neo
+        - Stream Deck Studio
+        - Virtual Stream Deck / Stream Deck Mobile
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Which action?
+      multiple: true
+      options:
+        - CPU
+        - Memory
+        - GPU
+        - Network
+        - Ping
+        - Speed Test
+        - Disk Activity
+        - Disk Space
+        - Battery
+        - Temperature
+        - Fan
+        - Dashboard
+        - System Monitor (dial)
+        - Joined dials
+        - Neo infobar
+        - Look & feel / background
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Stream Deck app (Preferences → General) and plugin (Preferences → Plugins).
+      placeholder: "Stream Deck 7.6.0, plugin 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Plugin log
+      description: |
+        Attach or paste the newest log file from:
+        - `~/Library/Logs/ElgatoStreamDeck/com.alexhensen.glassstatsformac0.log`
+        - `~/Library/Application Support/com.elgato.StreamDeck/Plugins/com.alexhensen.glassstatsformac.sdPlugin/logs/`
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or video
+      description: Drag images or a short video here if it helps. Please crop out your desktop picture if it is personal.
