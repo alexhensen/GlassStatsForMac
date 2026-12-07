@@ -24,7 +24,7 @@
 - **GPU** — usage and GPU memory.
 - **Network** — download and upload for all ports, or just Wi-Fi, Ethernet or your VPN, in MB/s or Mbps.
 - **Ping** — live latency to the server you actually care about (ICMP or TCP), with jitter and packet loss.
-- **Speed Test** — your real download and upload speed and latency, powered by Cloudflare. Press to test, or let it repeat every 30 minutes to 3 hours.
+- **Speed Test** — your real download and upload speed and latency, powered by Cloudflare. Press to test; the key shows an overview of the result for 30 seconds (press again to close it). Or let it repeat every 30 minutes to 3 hours.
 - **Disk Activity** — read and write speed, or how busy your disks are.
 - **Disk Space** — used space of your startup disk or any drive.
 - **Battery** — charge, time remaining, power or battery health.
