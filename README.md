@@ -38,7 +38,7 @@
 - **Warnings** — yellow and red at your own thresholds (or off), your own colours, and an optional **flash while red**.
 - **Refresh** every 1 to 10 seconds.
 - **Press** to open Activity Monitor, refresh, or switch to the next drive, direction, sensor or fan.
-- **Background** — your desktop picture, blurred and spread across the whole deck, or the built-in Aurora backdrop.
+- **Background** — your desktop picture, blurred and spread across the whole deck, or the built-in Aurora, Graphite or Black.
 
 <p align="center"><img src="screenshots/styles.png" alt="The ten styles"></p>
 
